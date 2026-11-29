@@ -58,7 +58,7 @@ Note that I usually write in French (I share my notes, so it makes sense that I 
 |   Name   |   Topic  |  Use case / Purpose | Technologies |
 |---    |:-:  |:-:  |:-:   |
 | [Scrutateur](https://github.com/zefrenchwan/scrutateur) | Template project  | Backend template server | Golang, postgresql, Docker |
-| [Perspectives](https://github.com/zefrenchwan/perspectives) | Information manager  | Any idea around knowledge representation | Golang |
+| [Spicilege](https://github.com/zefrenchwan/spicilege.git) | Information manager  | Any idea around knowledge representation | Golang |
 
 # May I use your code ? 
 
